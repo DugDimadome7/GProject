@@ -2,7 +2,7 @@ package Mapping;
 
 import java.util.HashMap;
 
-public class HashMapping {
+public class HashMapping implements HashStore {
     private final HashMap<String, FileRecordTemp> FileData = new HashMap<>();
 
     public void put(FileRecordTemp record){
