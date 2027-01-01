@@ -3,7 +3,7 @@ package Mapping;
 import java.util.HashMap;
 import java.util.Set;
 
-public class HashMapping {
+public class HashMapping implements HashStore {
     private final HashMap<String, FileRecordTemp> FileData = new HashMap<>();
 
     private final HashMap<String, Set<String>> DupeCheck = new HashMap<>();
