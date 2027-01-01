@@ -15,8 +15,12 @@ public class Sha256Algorithm implements HashAlgorithm {
     public String hash(InputStream input) throws IOException {
         try {
             MessageDigest digest = MessageDigest.getInstance("SHA-256");
-            byte[] contents = input.readAllBytes();
-            digest.update(contents);
+            byte[] buffer = new byte[8192];
+            int count = input.read(buffer);
+            while (count != -1) {
+                digest.update(buffer, 0, count);
+                count = input.read(buffer);
+            }
             byte[] result = digest.digest();
             return HexFormat.of().formatHex(result);
         } catch (NoSuchAlgorithmException e){
