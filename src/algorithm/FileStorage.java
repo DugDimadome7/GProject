@@ -33,7 +33,7 @@ public class FileStorage implements HashStore{
     @Override
     public void PrintAll(){
         for (String i : FileData.keySet())
-            System.out.println(i + ":" + FileData.get(i).getHash());
+            System.out.println(i + "  :  " + FileData.get(i).getHash());
     }
 
     public void ClearList(String input){
