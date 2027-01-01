@@ -17,7 +17,7 @@ public class Main {
 
         while (true) {
             System.out.println(
-                    "--------------------------------------\n" +"//Enter number for action:\n          \\\\\n" +
+                    "  ____________________________________\n" +"//Enter number for action:            \\\\\n" +
                     "||------------------------------------||\n" +
                     "||1.Add a file to be hashed.          ||\n" +
                     "||2.Print all stored values.          ||\n" +
@@ -73,7 +73,7 @@ public class Main {
                     String FindFile = myObj.nextLine();
 
                     if (store.contains(FindFile)) {
-                        System.out.println(store.get(FindFile));
+                        System.out.println(store.get(FindFile).getHash());
                     }
 
                     else{
@@ -101,7 +101,7 @@ public class Main {
                     return;
 
                 default:
-                    System.out.println("Invalid input.");
+                    System.out.println("Invalid input.\n");
                     break;
             }
         }
