@@ -22,7 +22,7 @@ public class FileCoordinating{
         String FileName = input.getFileName().toString();
 
         if (store.contains(FileName)) {
-            System.out.println("File name already stored, rename file.");
+            System.out.println("File name already stored, rename file.\n");
         }
 
         else{
@@ -31,6 +31,7 @@ public class FileCoordinating{
             FileRecordTemp record = new FileRecordTemp(FileName, FileHash);
 
             store.put(record);
+            System.out.println("File added successfully.\n");
         }
 
     }
@@ -47,7 +48,7 @@ public class FileCoordinating{
         }
 
         else {
-            System.out.println("File not found, please retry.");
+            System.out.println("File not found, please retry.\n");
         }
     }
 }

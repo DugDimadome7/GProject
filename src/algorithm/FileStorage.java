@@ -41,7 +41,7 @@ public class FileStorage implements HashStore{
             FileData.clear();
         }
         else{
-            System.out.println("Returning...");
+            System.out.println("Returning...\n");
         }
     }
 
@@ -49,11 +49,11 @@ public class FileStorage implements HashStore{
     public boolean hasHash(String input) {
         for (FileRecordTemp record : FileData.values())
             if (record.getHash().equals(input)) {
-                System.out.println(input + " ,this hash is already stored.");
+                System.out.println(input + " ,this hash is already stored.\n");
                 return true;
             }
 
-        System.out.println(input + " ,this hash isn't stored.");
+        System.out.println(input + " ,this hash isn't stored.\n");
 
         return false;
     }
