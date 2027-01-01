@@ -1,39 +1,19 @@
 package Mapping;
 
 public class FileRecordTemp {
-    private final String path;
     private final String hash;
-    private final String algorithm;
-    private final long size;
-    private final long modified;
+    private final String name;
 
-    public FileRecordTemp(String path, String hash, String algorithm,
-                          long size, long modified) {
-        this.path = path;
+    public FileRecordTemp(String name, String hash) {
+        this.name = name;
         this.hash = hash;
-        this.algorithm = algorithm;
-        this.size = size;
-        this.modified = modified;
     }
 
-    public String getPath(){
-        return path;
+    public String getName() {
+        return this.name;
     }
 
-    public String getHash(){
-        return hash;
+    public String getHash() {
+        return this.hash;
     }
-
-    public String getAlgorithm(){
-        return algorithm;
-    }
-
-    public long getSize(){
-        return size;
-    }
-
-    public long getModified(){
-        return modified;
-    }
-
 }
